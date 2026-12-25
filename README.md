@@ -1,7 +1,8 @@
 # 🔐 Password Generator (C++)
 
 A simple and efficient command-line password generator written in C++.
-It allows users to create random passwords with customizable options like uppercase letters, lowercase letters, numbers, and symbols.
+It allows users to create random passwords with customizable options like uppercase letters, lowercase letters, numbers, and symbols in certain format
+
 
 ---
 
@@ -88,4 +89,4 @@ password-generator-cpp/
 ---
 
 ## 🙌 Author
-SATWIKA VEMULLURI
+SATWIKA VEMULURI
